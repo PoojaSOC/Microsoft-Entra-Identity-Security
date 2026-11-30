@@ -73,3 +73,11 @@ This screenshot shows the security group created to support controlled read-only
 
 ![Read-Only Security Access Group](../screenshots-sanitised/07-SG-Security-ReadOnly-Access-Group-Creation.png)
 
+
+## 5. Identity and Access Flow Diagram
+
+The diagram below shows how Daniel Silva's account connects to groups, roles, permissions and Microsoft 365 resources.
+
+![Identity and Access Flow Diagram](access-flow-diagram.png)
+
+[View Access Flow Diagram](access-flow-diagram.png)

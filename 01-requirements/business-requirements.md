@@ -13,4 +13,4 @@ Daniel Silva joins Contoso Professional Services as a Cybersecurity Analyst in t
 - Exclude emergency access from Conditional Access policies.
 - Maintain audit records of identity changes.
 ## Expected Outcome
-Daniel receives the access required for his role without unnecessary administrative permissions.
+Daniel receives the access required for his role without unnecessary administrative permissions.All implementation results must be verified and documented in the authorised lab environment.

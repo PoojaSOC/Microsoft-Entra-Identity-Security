@@ -26,3 +26,8 @@
 This screenshot shows the Global Administrator role assigned to the MOD Administrator account. The role is eligible, meaning it can be activated when required. I used the administrative access provided in the lab to complete the configuration activities.
 
 ![Global Administrator Eligible Assignment](../screenshots-sanitised/02-MOD-Administrator-Global-Admin-Eligible-Assignment.png)
+### Conditional Access – Report-only Mode
+
+This screenshot shows the Conditional Access policy named CA-Require-MFA-SOC-Users. The policy was configured in Report-only mode to review its potential impact without enforcing it. It requires multifactor authentication for the targeted group.
+
+![Conditional Access Report-only Policy](../screenshots-sanitised/28-Conditional-Access-Validation.png)

@@ -507,16 +507,18 @@ The project demonstrates several important identity-security principles:
 **Collaboration access:** The Security Operations SharePoint site and document access were reviewed using the test identity.
 
 ## 4. Lab Limitations and Further Work
+The following activities were completed and reviewed during the lab:
+1. Configured and verified the first-sign-in password-change requirement.
+2. Completed MFA registration and challenge testing.
+3. Tested an allowed read-only security action and a denied modification action.
+4. Verified Daniel's OneDrive provisioning and internal sharing.
+5. Tested restrictions on anonymous and unapproved external sharing.
+6. Reviewed relevant audit records and retained sanitised evidence.
 
-The following items require additional testing or evidence before they can be reported as completed:
+### Known Lab Limitation
+An emergency access account was not created in this lab. Therefore, an emergency account exclusion was not configured or tested in the Conditional Access policy.
 
-1. Confirm the first-sign-in password-change setting.
-2. Confirm the emergency access account exclusion in the Conditional Access policy.
-3. Complete MFA registration and challenge testing if supported by the lab.
-4. Test an allowed read-only security action and a denied modification action.
-5. Confirm OneDrive provisioning and internal sharing.
-6. Test that anonymous and unapproved external sharing are restricted.
-7. Review relevant audit records and retain sanitised evidence.
+For a production environment, an emergency access account should be established and appropriately excluded from Conditional Access policies, with monitoring and regular testing.
 
 ## 5. Production Recommendations
 
@@ -533,9 +535,6 @@ In a production environment, the organisation should:
 ## 6. Conclusion
 
 This project demonstrates a practical employee onboarding workflow using Microsoft Entra ID and Microsoft 365 in an authorised lab environment.
-
 It shows how identity creation, group design, licence assignment, Conditional Access evaluation, role selection and SharePoint collaboration contribute to identity and access management.
-
 The project also highlights the importance of validating effective access rather than relying only on configuration screenshots.
-
 Further testing is required for the items identified in the validation summary before the onboarding workflow can be considered fully verified.

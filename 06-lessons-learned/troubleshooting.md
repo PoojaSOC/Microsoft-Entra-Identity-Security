@@ -1,4 +1,4 @@
-Troubleshooting and Technical Issues
+**Troubleshooting and Technical Issues**
 
 During the Microsoft Entra ID and Microsoft 365 lab activities, I encountered several technical issues. I investigated these issues, tested available options and identified the causes or limitations where possible.
 

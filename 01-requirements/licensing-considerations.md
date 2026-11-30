@@ -8,33 +8,15 @@ This project uses Microsoft Entra ID and Microsoft 365 to set up a new employee 
 
 The following services were used or considered during the lab:
 
-Microsoft Entra ID
-
-Microsoft 365 admin centre
-
-Microsoft Teams
-
-SharePoint Online
-
-OneDrive for Business
-
-Exchange Online
-
-Conditional Access policies
-
-Microsoft 365 licence assignment through security groups
+Microsoft Entra ID,Microsoft 365 admin centre,Microsoft Teams,SharePoint Online,OneDrive for Business,Exchange Online,Conditional Access policies,Microsoft 365 licence assignment through security groups
 
 3. Licence Assignment
 
 Instead of assigning a licence directly to each user, I used a security group to manage licence assignment.
 
-Security Group
+Security Group (SG-LIC-M365-E5-SOC)
 
-Purpose
-
-SG-LIC-M365-E5-SOC
-
-Assigns the Microsoft 365 E5 licence
+Purpose (Assigns the Microsoft 365 E5 licence)
 
 Using a group makes it easier to manage licences when new employees join or leave the team.
 
@@ -45,7 +27,6 @@ Environment: Contoso Electronics lab tenant
 Subscriptions identified:
 
 Microsoft 365 E5 (no Teams): Initially 20/20 licences assigned.
-
 Microsoft Teams Enterprise: 20/20 licences assigned.
 
 Licensing Issue
@@ -67,10 +48,12 @@ Outcome
 The licensing issue was resolved, and Daniel received the required Microsoft 365 E5 licence for the lab activities.
 
 
-### Licence Availability Evidence
+### License Availability Evidence
 
 The screenshot below shows the licence usage in the lab tenant before the licence was reassigned to Daniel.
 
+Evidence 1: Microsoft 365 License Overview
 ![Microsoft 365 Licence Overview](../screenshots-sanitised/02-Microsoft-Licence-Overview.png)
 
+Evidence 2: Daniel's Inherited License Assignment
 ![Daniel's Inherited Licence](../screenshots-sanitised/11-Daniel-Silva-Inherited-Licence.png)

@@ -287,6 +287,7 @@ The report-only sign-in log provides evidence of policy evaluation in the sign-i
 
 ![Conditional Access report-only sign-in log](../screenshots-sanitised/14-Report-Only-Sign-In-Log.png)
 
+![Daniel Silva sign-in logs](../screenshots-sanitised/28A-Daniel-Sign-In-Logs-Overview-Sanitised.png)
 ---
 
 # Phase 5 – Read-Only Security Role Assignment

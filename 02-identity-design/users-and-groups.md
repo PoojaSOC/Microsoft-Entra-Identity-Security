@@ -32,3 +32,44 @@ Using groups instead of managing every permission individually makes access easi
 This approach supports the principle of least privilege by ensuring that users receive only the access needed to perform their work.
 
 The group design described in this document provides the foundation for the implementation. Actual configuration, group membership and access-testing results are documented in their respective project sections.
+
+
+## 4. Evidence – User and Group Design
+
+### 4.1 Daniel Silva – User Creation
+
+This screenshot confirms that Daniel Silva's account was created in Microsoft Entra ID and is listed as a Member user.
+
+![Daniel Silva User Creation](../screenshots-sanitised/03-Daniel-Silva-Created.png)
+
+
+### 4.2 Microsoft 365 Licence Group
+
+This screenshot shows the security group created to manage Microsoft 365 licence assignment.
+
+![Microsoft 365 Licence Group](../screenshots-sanitised/04-SG-LIC-M365-E5-SOC-Group-Creation.png)
+
+
+
+### 4.3 Conditional Access Group
+
+This screenshot shows the security group created to target users for the MFA Conditional Access policy.
+
+![Conditional Access Group](../screenshots-sanitised/05-SG-CA-MFA-Required-Group-Creation.png)
+
+
+
+### 4.4 Security Operations Group
+
+This screenshot shows the Microsoft 365 group created to support Security Operations collaboration.
+
+![Security Operations Group](../screenshots-sanitised/06-M365-Security-Operations-Group-Creation.png)
+
+
+
+### 4.5 Read-Only Security Access Group
+
+This screenshot shows the security group created to support controlled read-only security access.
+
+![Read-Only Security Access Group](../screenshots-sanitised/07-SG-Security-ReadOnly-Access-Group-Creation.png)
+

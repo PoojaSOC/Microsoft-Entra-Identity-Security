@@ -25,4 +25,4 @@
 
 This screenshot shows the Global Administrator role assigned to the MOD Administrator account. The role is eligible, meaning it can be activated when required. I used the administrative access provided in the lab to complete the configuration activities.
 
-![Global Administrator Eligible Assignment](../screenshots-sanitised/02-MOD-Administrator-Global-Admin-Eligible-Assignment.webp)
+![Global Administrator Eligible Assignment](../screenshots-sanitised/02-MOD-Administrator-Global-Admin-Eligible-Assignment.png)

@@ -413,9 +413,9 @@ They do not, by themselves, prove that every site-owner or external-sharing rest
 
 ## 6. Implementation Evidence
 
-**Evidence – Daniel Silva's Security Operations Group Membership**
+**This screenshot shows the Security Operations SharePoint team site, including its navigation and document library, which supports the team's collaboration activities**
 
-![Daniel Silva group membership](../screenshots-sanitised/19-SharePoint-Site-Member-Group-Verification.png)
+![Security Operations SharePoint site](../screenshots-sanitised/5-Security-Operations-SharePoint-Site.png)
 
 This screenshot confirms that Daniel Silva is listed as a member of the M365-Security-Operations group.
 **Evidence 15 – Daniel's document upload**

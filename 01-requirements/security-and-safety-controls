@@ -1,1 +1,20 @@
+# Security and Safety Controls
 
+## 1. Lab Safety
+
+- I completed all project activities in an authorised Microsoft 365 lab environment.
+- I used fictional test accounts instead of real employee details.
+- I made changes only using the administrative access provided for the lab.
+- Emergency access account configuration was not completed as part of this lab. This remains a security consideration for a production environment.
+
+## 2. Data Protection
+
+- I have not included any passwords, temporary passwords or recovery codes in my documentation.
+- I removed sensitive details such as tenant IDs, object IDs and email addresses from the evidence.
+- I checked and sanitised screenshots before adding them to GitHub.
+
+## 3. Implementation Approach
+
+- I considered the level of access each user needed before assigning permissions.
+- I tested Conditional Access policies in Report-only mode before considering enforcement.
+- I recorded any lab limitations instead of claiming that features were configured when they were not.

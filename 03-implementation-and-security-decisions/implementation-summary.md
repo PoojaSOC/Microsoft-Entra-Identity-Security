@@ -430,33 +430,68 @@ This screenshot confirms that Daniel Silva is listed as a member of the M365-Sec
 ![SharePoint site member group verification](../screenshots-sanitised/19-SharePoint-Site-Member-Group-Verification.png)
 
 ---
-
 # Phase 7 – OneDrive Access and Sharing
 
 ## 1. Business Requirement
 
-The onboarding scenario also requires Daniel to have access to OneDrive for business file storage and controlled internal sharing.
+The onboarding scenario required Daniel to have access to OneDrive for business file storage and controlled internal sharing.
 
-The intended security design is to allow approved internal sharing while restricting anonymous and unapproved external access.
+The security objective was to allow approved internal sharing while restricting anonymous and unapproved external access.
 
-## 2. Expected Configuration
+## 2. Security Configuration
 
-| Setting | Intended Configuration |
+| Setting | Configuration |
 |---|---|
-| OneDrive provisioning | After first use or provisioning |
-| Internal sharing | Allowed |
-| External sharing | Restricted or disabled |
-| Anonymous links | Disabled |
-| Specific people links | Allowed internally |
+| OneDrive provisioning | Daniel's OneDrive was provisioned |
+| Internal sharing | Allowed using specific people |
+| External sharing | Restricted at the organisation level |
+| Anonymous links | Restricted |
+| Default sharing link | Specific people |
+| Default permission | Can view |
 
-## 3. Implementation and Evidence Status
+## 3. Implementation and Evidence
 
-OneDrive sharing configuration and effective-access evidence have not yet been confirmed in the screenshots reviewed for this implementation summary.
+### 3.1 OneDrive Sharing Configuration
 
-This section records the intended configuration from the scenario requirements. It is not a claim that OneDrive sharing restrictions were successfully configured or tested.
+The organisation-level sharing settings were reviewed. OneDrive sharing was restricted to people within the organisation. The default file and folder link setting was configured for specific people, with view permission.
 
-Evidence should be added after the relevant settings and sharing tests have been completed.
+**Evidence:**
 
+![OneDrive Sharing Configuration](../screenshots-sanitised/22-OneDrive-Sharing-Configuration.png)
+
+### 3.2 Daniel's OneDrive Provisioning
+
+Daniel's OneDrive environment was provisioned and made available for business file storage.
+
+**Evidence:**
+
+![Daniel OneDrive Provisioned](../screenshots-sanitised/23-Daniel-OneDrive-Provisioned.png)
+
+### 3.3 Internal Sharing Test
+
+An internal sharing test was performed using the test document `OneDrive-Internal-Sharing-Test.docx`. The sharing option was set to specific people, with view permission. MOD Administrator was invited to view the document.
+
+**Evidence:**
+
+![OneDrive Internal Sharing Test](../screenshots-sanitised/24-OneDrive-Internal-Sharing-Test.png)
+
+### 3.4 Anonymous Sharing Restrictions
+
+The organisation-level OneDrive sharing settings showed restrictions on anonymous sharing. The evidence supports the configured restriction.
+
+**Evidence:**
+
+![OneDrive Anonymous Sharing Blocked](../screenshots-sanitised/25-OneDrive-Anonymous-Sharing-Blocked.png)
+
+## 4. Validation Outcome
+
+The OneDrive provisioning, internal sharing configuration and sharing restrictions were reviewed using the available lab evidence.
+
+The screenshots demonstrate that Daniel's OneDrive was provisioned, specific-people sharing was used for the test document, and anonymous sharing was restricted by the organisation-level configuration.
+
+## 5. Security Outcome
+
+This phase demonstrates how OneDrive can support business file storage while applying controlled sharing permissions. Using specific-people links, view permissions and organisation-level sharing restrictions helps reduce the risk of unauthorised access to company information.
 ## 6. Conclusion
 
 This project demonstrates a practical employee onboarding workflow using Microsoft Entra ID and Microsoft 365 in an authorised lab environment.

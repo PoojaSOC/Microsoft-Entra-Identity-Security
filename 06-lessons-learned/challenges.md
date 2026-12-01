@@ -14,6 +14,8 @@ During the Microsoft Entra ID lab, I faced several practical challenges:
 
 **Issue:** I accidentally deleted my lab administrator account from Microsoft Authenticator and could no longer complete MFA sign-in to the Skillable lab tenant.
 
+[View MFA Verification Failure Screenshot](../screenshots-sanitised/mfa-verification-failure-after-account-deletion.png)
+
 **Troubleshooting Attempts:**
 - Tried signing in using Authenticator notifications.
 - Received error **500121**.

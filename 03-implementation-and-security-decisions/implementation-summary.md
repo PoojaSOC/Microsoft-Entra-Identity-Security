@@ -1,5 +1,4 @@
 # Implementation Summary – Daniel Silva
-
 ## Project Overview
 
 | Detail | Information |
@@ -22,7 +21,6 @@ All activities were completed in an authorised Microsoft 365 lab environment usi
 ---
 
 # Phase 1 – Employee Identity Provisioning
-
 ## 1. Business Requirement
 
 Contoso Professional Services required a centrally managed identity for Daniel Silva, a new Cybersecurity Analyst joining the Security Operations team.
@@ -459,82 +457,9 @@ This section records the intended configuration from the scenario requirements. 
 
 Evidence should be added after the relevant settings and sharing tests have been completed.
 
----
-
-# Phase 8 – Implementation Outcome and Validation Summary
-
-## 1. Summary of Work
-
-The onboarding implementation covered the following activities:
-
-- Created Daniel Silva's fictional employee identity.
-- Created security and Microsoft 365 groups for separate access purposes.
-- Used group-based licensing for the Microsoft 365 licence.
-- Evaluated Conditional Access using What If and report-only sign-in evidence.
-- Assigned the Security Reader role for the read-only security access requirement.
-- Created and reviewed the Security Operations SharePoint collaboration environment.
-- Uploaded and accessed a test document using Daniel's identity.
-
-## 2. Evidence-Based Validation Summary
-
-| Area | Evidence Available | Conclusion |
-|---|---|---|
-| Employee identity | User creation screenshot | Created |
-| Group design | Four group creation screenshots | Groups created |
-| Group-based licensing | Inherited licence screenshot | Inherited licence evidenced |
-| Conditional Access | What If and report-only screenshots | Evaluated in report-only mode |
-| Security Reader | Role assignment screenshot | Assignment evidenced |
-| Administrative role status | Daniel role status screenshot | Reviewed |
-| SharePoint site | Site screenshot | Site available |
-| SharePoint collaboration | Upload and access screenshots | Collaboration activity evidenced |
-| Site membership | Member group screenshot | Membership reviewed |
-| OneDrive sharing | No confirmed evidence | Not yet verified |
-| Enforced MFA | No confirmed enforcement evidence | Not yet verified |
-| Denied administrative action | No confirmed negative-test evidence | Not yet verified |
-
-## 3. Security Decisions
-
-The project demonstrates several important identity-security principles:
-
-**Centralised identity management:** Daniel's identity was created and managed through Microsoft Entra ID.
-
-**Group-based access design:** Separate groups were created for licensing, Conditional Access targeting, collaboration and read-only security access.
-
-**Least privilege:** Security Reader was selected instead of broad administrative access.
-
-**Safe Conditional Access testing:** Report-only mode and What If evaluation were used to review policy behaviour before enforcement.
-
-**Collaboration access:** The Security Operations SharePoint site and document access were reviewed using the test identity.
-
-## 4. Lab Limitations and Further Work
-The following activities were completed and reviewed during the lab:
-1. Configured and verified the first-sign-in password-change requirement.
-2. Completed MFA registration and challenge testing.
-3. Tested an allowed read-only security action and a denied modification action.
-4. Verified Daniel's OneDrive provisioning and internal sharing.
-5. Tested restrictions on anonymous and unapproved external sharing.
-6. Reviewed relevant audit records and retained sanitised evidence.
-
-### Known Lab Limitation
-An emergency access account was not created in this lab. Therefore, an emergency account exclusion was not configured or tested in the Conditional Access policy.
-
-For a production environment, an emergency access account should be established and appropriately excluded from Conditional Access policies, with monitoring and regular testing.
-
-## 5. Production Recommendations
-
-In a production environment, the organisation should:
-
-- Maintain a separate emergency access account and exclude it from applicable Conditional Access policies.
-- Test Conditional Access policies in report-only mode before enforcement.
-- Review group membership and licence assignments regularly.
-- Apply least-privilege roles based on actual job responsibilities.
-- Restrict SharePoint and OneDrive sharing according to organisational policy.
-- Review sign-in logs, audit records and access changes.
-- Remove access promptly when an employee changes roles or leaves the organisation.
-
 ## 6. Conclusion
 
 This project demonstrates a practical employee onboarding workflow using Microsoft Entra ID and Microsoft 365 in an authorised lab environment.
 It shows how identity creation, group design, licence assignment, Conditional Access evaluation, role selection and SharePoint collaboration contribute to identity and access management.
 The project also highlights the importance of validating effective access rather than relying only on configuration screenshots.
-Further testing is required for the items identified in the validation summary before the onboarding workflow can be considered fully verified.
+

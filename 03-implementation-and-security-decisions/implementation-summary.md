@@ -269,11 +269,20 @@ The lab evidence does not establish that a separate emergency access account was
 
 ## 5. Validation
 
-The What If screenshot provides evidence of Conditional Access evaluation.
+The Conditional Access What If test provides evidence of policy evaluation for Daniel Silva.
 
-The report-only sign-in log provides evidence of policy evaluation in the sign-in records.
+The report-only sign-in log provides evidence of Conditional Access evaluation in the sign-in records. As the policy was configured in Report-only mode, it was not enforcing the MFA requirement.
 
-**Important:** Report-only mode evaluates the policy but does not enforce the MFA requirement. A successful MFA challenge or enforced MFA result must not be claimed from these screenshots alone.
+### MFA Registration and Sign-in Validation
+
+Daniel Silva's authentication methods were reviewed in Microsoft Entra ID. Microsoft Authenticator was listed as a usable authentication method and the default sign-in method.
+
+Daniel's sign-in was also reviewed to validate MFA authentication. 
+**Supporting Evidence:**
+
+![Daniel's MFA Methods](../screenshots-sanitised/27-Daniel-MFA-Methods.png)
+
+![Conditional Access MFA Policy](../screenshots-sanitised/28-Conditional-Access-Validation.png)
 
 ## 6. Implementation Evidence
 
